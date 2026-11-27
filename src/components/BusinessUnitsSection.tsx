@@ -39,8 +39,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '학교 복도·화단·운동장 주변 등 교내 환경정비를 지원하며 학생들에게 쾌적한 배움터를 제공하는 공익활동입니다.',
     workCondition: '월 30시간 · 월 290,000원',
-    imagePath: '/src/assets/images/unit_safety_library_support_1795757357989.jpg',
-    imageAlt: '학교 도서실과 교내 공간을 정성껏 돌보며 정리하시는 어르신의 모습',
+    imagePath: '/src/assets/images/anime_school_care_1795757821136.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 학교 마당의 낙엽을 쓸고 화단에 물을 주는 어르신들',
   },
   {
     id: 'unit-meal-care',
@@ -52,8 +52,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '초등학교 급식 시간 전후로 식생활관 위생 점검, 테이블 정리, 질서 유지 및 배식 보조를 돕는 활동입니다.',
     workCondition: '월 30시간 · 월 290,000원',
-    imagePath: '/src/assets/images/unit_school_safety_care_1795757357167.jpg',
-    imageAlt: '초등학교 현장에서 아이들을 반갑게 맞이하고 돌보는 어르신의 모습',
+    imagePath: '/src/assets/images/anime_meal_care_1795757821362.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 밝은 학교 급식실에서 미소 지으며 급식 배식을 돕는 어르신',
   },
   {
     id: 'unit-child-safety',
@@ -65,8 +65,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '등·하교 시간대 학교 앞 횡단보도와 통학로에서 아이들이 안전하게 건널 수 있도록 교통안전 지도를 진행합니다.',
     workCondition: '월 30시간 · 월 290,000원',
-    imagePath: '/src/assets/images/unit_school_safety_care_1795757357167.jpg',
-    imageAlt: '안전 조끼를 착용하고 초등학생들의 안전한 횡단보도 이동을 돕는 어르신',
+    imagePath: '/src/assets/images/anime_child_safety_1795757821717.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 노란 안전 깃발을 들고 초등학생들의 횡단보도 이동을 돕는 어르신',
   },
   {
     id: 'unit-village-love',
@@ -78,8 +78,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '우리 동네 공원과 버스정류장, 천안천 주변 시설물의 파손 여부와 청결 상태를 살피고 환경정비를 수행합니다.',
     workCondition: '월 30시간 · 월 290,000원',
-    imagePath: '/src/assets/images/unit_urban_garden_eco_1795757357216.jpg',
-    imageAlt: '야외 마을 공간과 녹지를 돌보며 활기차게 활동하시는 어르신들',
+    imagePath: '/src/assets/images/anime_village_love_1795757822703.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 하천변 공원과 정류장 주변 화단을 가꾸는 어르신들',
   },
   {
     id: 'unit-urban-farmer',
@@ -91,8 +91,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '텃밭을 함께 가꾸며 수확한 신선한 채소를 독거어르신 등 지역 내 도움이 필요한 이웃들에게 나누는 보람찬 사업단입니다.',
     workCondition: '월 30시간 · 월 290,000원',
-    imagePath: '/src/assets/images/unit_urban_garden_eco_1795757357216.jpg',
-    imageAlt: '햇살 좋은 텃밭에서 싱그러운 채소를 가꾸며 웃으시는 도시농부 어르신들',
+    imagePath: '/src/assets/images/anime_urban_farmer_1795757822333.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 밀짚모자를 쓰고 텃밭에서 토마토와 상추를 수확하는 어르신들',
   },
   {
     id: 'unit-eco-cheonan',
@@ -104,8 +104,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '우유팩·종이팩 분리배출 수거와 세척을 통해 자원 재활용을 돕고 지역사회 탄소중립 및 ESG 실천을 이끄는 사업단입니다.',
     workCondition: '월 30시간 · 월 290,000원',
-    imagePath: '/src/assets/images/senior_community_work_hero_1795753689366.jpg',
-    imageAlt: '친환경 커뮤니티 공간에서 식물과 자원을 가꾸며 함께 활동하는 어르신들',
+    imagePath: '/src/assets/images/anime_eco_cheonan_1795757823160.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 깨끗하게 세척한 종이팩을 분리수거 바구니에 정리하는 어르신들',
   },
 
   // 노인역량활용사업
@@ -119,8 +119,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '사전 직무교육을 이수한 뒤 LPG 가스 사용 가구를 방문해 노후 호스·밸브 상태를 살피고 안전 사용 수칙을 안내합니다.',
     workCondition: '월 60시간 이상 · 월 761,040원 수준',
-    imagePath: '/src/assets/images/gallery_agency_exchange_1795755935672.jpg',
-    imageAlt: '사전 교육 및 안전점검 안내 자료를 검토하며 협의하는 참여 어르신들',
+    imagePath: '/src/assets/images/anime_gas_safety_1795757824879.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 점검표를 들고 주택 가스 밸브를 꼼꼼히 살피는 어르신 안전관리원',
   },
   {
     id: 'unit-senior-safety',
@@ -132,8 +132,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '치안센터 방문 민원인 응대 보조 또는 관내 경로당을 순회하며 전기·소방 안전상태를 점검하는 전문 안전지원 활동입니다.',
     workCondition: '월 60시간 이상 · 월 761,040원 수준',
-    imagePath: '/src/assets/images/gallery_agency_exchange_1795755935672.jpg',
-    imageAlt: '기관 현장에서 안내 자료를 바탕으로 안전관리 업무를 준비하는 어르신들',
+    imagePath: '/src/assets/images/anime_senior_safety_1795757824733.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 어르신 쉼터 앞에서 반갑게 인사를 나누며 안전을 살피는 시니어안전지킴이',
   },
   {
     id: 'unit-public-service',
@@ -145,8 +145,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '천안시 관내 공공기관과 복지시설에서 민원서류 안내, 무인민원발급기 보조, 기초 행정업무를 지원하는 역량활용 사업단입니다.',
     workCondition: '월 60시간 이상 · 월 761,040원 수준',
-    imagePath: '/src/assets/images/gallery_agency_exchange_1795755935672.jpg',
-    imageAlt: '공공서비스 업무 지원을 위해 서류와 안내 책자를 살피는 어르신들',
+    imagePath: '/src/assets/images/anime_public_service_1795757824003.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 민원 안내 창구에서 방문객의 서류 작성을 친절히 돕는 어르신',
   },
   {
     id: 'unit-childcare-support',
@@ -158,8 +158,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '보육교사의 업무 부담을 덜어드리고 영유아가 안전한 환경에서 생활할 수 있도록 실내 위생 관리와 급식·등하원을 돕습니다.',
     workCondition: '월 60시간 이상 · 월 761,040원 수준',
-    imagePath: '/src/assets/images/unit_school_safety_care_1795757357167.jpg',
-    imageAlt: '아이들의 안전한 생활과 등하원을 따뜻하게 돌보시는 어르신',
+    imagePath: '/src/assets/images/anime_childcare_support_1795757824690.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 유치원 교실에서 아이들에게 동화책을 읽어주시는 할머니',
   },
   {
     id: 'unit-namsan-center',
@@ -171,8 +171,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '천안시 어르신일자리복지센터를 방문하시는 시민과 어르신들께 층별 시설을 안내하고 쾌적한 센터 환경을 유지합니다.',
     workCondition: '월 60시간 이상 · 월 761,040원 수준',
-    imagePath: '/src/assets/images/senior_community_work_hero_1795753689366.jpg',
-    imageAlt: '어르신일자리복지센터 내 커뮤니티 공간을 쾌적하게 가꾸는 어르신들',
+    imagePath: '/src/assets/images/anime_namsan_center_1795757825990.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 복지센터 로비에서 안내 책자를 들고 방문객을 맞이하는 어르신',
   },
   {
     id: 'unit-dev-manager',
@@ -184,8 +184,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '발달장애인 복지시설에서 교육·여가 프로그램이 안전하고 원활하게 진행될 수 있도록 곁에서 세심히 지원합니다.',
     workCondition: '월 60시간 이상 · 월 761,040원 수준',
-    imagePath: '/src/assets/images/senior_community_work_hero_1795753689366.jpg',
-    imageAlt: '복지시설 프로그램 공간에서 참여자들과 소통하며 활동을 돕는 어르신',
+    imagePath: '/src/assets/images/anime_dev_manager_1795757905905.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 함께 종이접기와 그림 그리기를 하며 즐겁게 활동 보조를 하는 모습',
   },
   {
     id: 'unit-instructor',
@@ -197,8 +197,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '어르신의 풍부한 경륜과 특기를 살려 지역아동센터·돌봄교실 아동들에게 바둑, 보드게임 등 유익한 프로그램을 지도합니다.',
     workCondition: '월 60시간 이상 · 월 761,040원 수준',
-    imagePath: '/src/assets/images/unit_safety_library_support_1795757357989.jpg',
-    imageAlt: '교육 공간에서 아이들의 학습과 독서 활동을 돕는 어르신 강사',
+    imagePath: '/src/assets/images/anime_boardgame_instructor_1795757826633.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 아이들과 테이블에 둘러앉아 바둑을 지도하는 어르신 강사',
   },
   {
     id: 'unit-consultant-finance',
@@ -210,8 +210,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '금융권·행정 퇴직자 등 관련 역량을 보유한 어르신이 시니어 고객의 ATM·창구 이용을 돕고 금융사기 예방을 안내합니다.',
     workCondition: '월 60시간 이상 · 월 761,040원 수준',
-    imagePath: '/src/assets/images/gallery_agency_exchange_1795755935672.jpg',
-    imageAlt: '안내 책자를 보며 상담 및 금융 지원 업무를 준비하는 어르신들',
+    imagePath: '/src/assets/images/anime_finance_consultant_1795757826616.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 태블릿을 보여주며 안전한 금융 이용 방법을 설명하는 시니어 컨설턴트',
   },
   {
     id: 'unit-medical-library',
@@ -223,8 +223,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '병원·보건소 내원객 안내 및 수납 기기 이용 보조, 또는 학교 도서관 사서 보조(도서 정리·대출 반납) 업무를 수행합니다.',
     workCondition: '월 60시간 이상 · 월 761,040원 수준',
-    imagePath: '/src/assets/images/unit_safety_library_support_1795757357989.jpg',
-    imageAlt: '초등학교 도서관 서가에서 책을 정리하며 환하게 미소 짓는 어르신',
+    imagePath: '/src/assets/images/anime_library_medical_1795757887767.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 밝은 도서관 서가에 동화책을 정성스럽게 꽂는 어르신 서포터즈',
   },
 
   // 공동체사업단
@@ -238,8 +238,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '천안 대표 명소인 독립기념관 방문객들에게 시니어 바리스타가 직접 내린 커피와 베이커리를 제공하는 공동체 매장입니다.',
     workCondition: '근로계약 기준 · 월 35만 원 이상',
-    imagePath: '/src/assets/images/gallery_silver_cafe_barista_1795755933944.jpg',
-    imageAlt: '실버카페에서 커피를 내리며 손님과 소통하는 시니어 바리스타 어르신들',
+    imagePath: '/src/assets/images/anime_cafe_byeolmuri_1795757887056.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 전통 정자가 보이는 카페 창가에서 라떼와 크루아상을 내어주는 바리스타',
   },
   {
     id: 'unit-silver-cafe',
@@ -251,8 +251,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '바리스타 교육을 수료한 어르신들이 원두 로스팅·음료 제조·매장 운영을 주도하며 지역 축제에도 참여하는 대표 카페입니다.',
     workCondition: '근로계약 기준 · 월 35만 원 이상',
-    imagePath: '/src/assets/images/gallery_silver_cafe_barista_1795755933944.jpg',
-    imageAlt: '앞치마를 두르고 정성껏 드립 커피를 준비하는 실버카페 시니어 바리스타들',
+    imagePath: '/src/assets/images/anime_silver_cafe_1795757887590.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 원목 바에서 핸드드립 커피를 정성껏 내리는 시니어 바리스타 부부',
   },
   {
     id: 'unit-camellia',
@@ -264,8 +264,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '따뜻한 차와 함께 족욕 힐링 체험을 제공하는 이색 시니어 카페로, 매장 청결 관리와 고객 안내를 담당합니다.',
     workCondition: '근로계약 기준 · 월 35만 원 이상',
-    imagePath: '/src/assets/images/unit_craft_workshop_camellia_1795757358916.jpg',
-    imageAlt: '차와 허브 재료를 손질하며 힐링 체험 공간을 운영하는 어르신들',
+    imagePath: '/src/assets/images/anime_footbath_camellia_1795757887540.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 동백꽃이 피어난 아늑한 족욕카페에서 따뜻한 차를 대접하는 모습',
   },
   {
     id: 'unit-gs25',
@@ -277,8 +277,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '어르신 친화형 POS 시스템을 갖춘 시니어동행편의점에서 교대 근무로 상품 진열과 계산, 고객 응대를 수행합니다.',
     workCondition: '근로계약 기준 · 월 35만 원 이상',
-    imagePath: '/src/assets/images/unit_senior_convenience_store_1795757358247.jpg',
-    imageAlt: '밝은 편의점 매장에서 진열을 정리하고 손님을 반갑게 맞이하는 시니어 근무자',
+    imagePath: '/src/assets/images/anime_convenience_store_1795757886763.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 아기자기한 동네 편의점 계산대에서 환하게 웃는 시니어 근무자',
   },
   {
     id: 'unit-gogi-babsang',
@@ -290,8 +290,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '지역의 신선한 농축산물로 정성껏 한식을 만들어 판매하는 외식 사업단으로, 조리 및 홀 서빙 업무를 함께합니다.',
     workCondition: '근로계약 기준 · 월 35만 원 이상',
-    imagePath: '/src/assets/images/unit_bakery_hodugwaja_kitchen_1795757358022.jpg',
-    imageAlt: '깔끔한 조리 공간에서 위생 복장을 갖추고 음식을 정성껏 준비하는 어르신들',
+    imagePath: '/src/assets/images/anime_korean_diner_1795757828903.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 따끈한 찌개와 반찬 한 상을 정성스레 내어오는 한식당 어르신',
   },
   {
     id: 'unit-walnut-cake',
@@ -303,8 +303,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '천안의 명물 호두과자를 직접 반죽하고 구워내어 포장·판매하며, 방문객 대상 호두과자 만들기 체험도 운영하는 인기 사업단입니다.',
     workCondition: '근로계약 기준 · 월 35만 원 이상',
-    imagePath: '/src/assets/images/unit_bakery_hodugwaja_kitchen_1795757358022.jpg',
-    imageAlt: '갓 구워낸 노릇한 호두과자를 정성스럽게 포장하며 웃으시는 어르신 제과사들',
+    imagePath: '/src/assets/images/anime_walnut_pastry_1795757887582.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 제빵 모자를 쓰고 노릇노릇한 호두과자를 구워내는 어르신 제과사들',
   },
   {
     id: 'unit-babsang-pizza',
@@ -316,8 +316,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '어르신들이 직접 도우와 토핑을 준비해 구워내는 외식 사업단으로, 위생적인 주방 환경에서 협업 근무를 진행합니다.',
     workCondition: '근로계약 기준 · 월 35만 원 이상',
-    imagePath: '/src/assets/images/unit_bakery_hodugwaja_kitchen_1795757358022.jpg',
-    imageAlt: '깔끔한 베이커리·외식 주방에서 즐겁게 식품을 제조하는 어르신들',
+    imagePath: '/src/assets/images/anime_pizza_kitchen_1795757887356.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 화덕 앞에서 방금 구워낸 먹음직스러운 피자를 들고 웃는 할아버지 요리사',
   },
   {
     id: 'unit-byeolkkot',
@@ -329,8 +329,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '압화·천연소품 등 손재주를 활용한 수공예품을 제작·판매하고 지역사회 공예 체험 강좌를 운영하는 공방형 사업단입니다.',
     workCondition: '근로계약 기준 · 월 35만 원 이상',
-    imagePath: '/src/assets/images/unit_craft_workshop_camellia_1795757358916.jpg',
-    imageAlt: '따뜻한 공방 테이블에 둘러앉아 꽃과 도자기 공예품을 만드는 어르신 장인들',
+    imagePath: '/src/assets/images/anime_craft_studio_1795757886676.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 햇살 드는 공방 테이블에서 압화 책갈피와 자수 소품을 만드는 어르신들',
   },
 
   // 취업지원
@@ -344,8 +344,8 @@ const BUSINESS_UNITS: BusinessUnit[] = [
     detailNote:
       '경비·미화·시설관리·사무·조리·돌봄 등 어르신 채용 수요가 있는 지역 민간 기업과 구직 희망 어르신을 연결해 드립니다.',
     workCondition: '취업처 근로계약 기준 (최저임금 이상)',
-    imagePath: '/src/assets/images/gallery_agency_exchange_1795755935672.jpg',
-    imageAlt: '구직 상담 테이블에서 일자리 정보를 함께 살펴보며 상담하는 모습',
+    imagePath: '/src/assets/images/anime_job_placement_1795757886292.jpg',
+    imageAlt: '따뜻한 동화풍 애니메이션 일러스트: 밝은 기업 로비에서 채용 담당자와 반갑게 악수하는 어르신',
   },
 ];
 
