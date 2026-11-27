@@ -1,0 +1,6 @@
+{
+  "name": "노인일자리 참여자격 자가진단",
+  "description": "만 60세 이상 어르신을 위한 노인일자리 및 사회활동 지원사업 4대 유형별 참여자격 간편 자가진단 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
